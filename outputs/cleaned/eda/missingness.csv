@@ -1,0 +1,15 @@
+column,missing_fraction
+termdays,1.0
+closeddate,1.0
+loanamount_y,1.0
+totaldue,1.0
+approveddate,1.0
+level_of_education_clients,0.8985805860805861
+employment_status_clients,0.36446886446886445
+age,0.2516025641025641
+bank_account_type,0.2516025641025641
+loan_default,0.0
+customerid,0.0
+loanamount_x,0.0
+loannumber,0.0
+systemloanid,0.0
